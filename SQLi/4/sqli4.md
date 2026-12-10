@@ -33,7 +33,7 @@ Hicimos una prueba con:
 
 Sabemos que funciona porque devuelve todos los productos en lugar de solo esos 4.
 
-Para saber cuántas columnas devuelve la consulta del backend tenemos varias opciones: probar con un `UNION` de varios tamaños hasta que una funcione, o usar `ORDER BY` con la cantidad de columnas, que resulta más rápido.
+Para saber cuántas columnas devuelve la consulta del backend tenemos varias opciones. Podemos probar con un `UNION` de varios tamaños hasta que una funcione, o usar `ORDER BY` con la cantidad de columnas, que resulta más rápido.
 
 Probamos hasta llegar al número de columnas válido. En este caso son 3.
 

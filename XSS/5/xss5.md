@@ -21,7 +21,7 @@ Después voy a Burp para ver la petición que se genera.
 
 Filtro lo que busqué en la respuesta HTML: "Prueba".
 
-Encuentro en el javacript de la aplicación una variable `searchTerms`, a la que se le asigna el valor que puse.
+Encuentro en el JavaScript de la aplicación una variable `searchTerms`, a la que se le asigna el valor que puse.
 
 ![Imagen 3](3.png)
 

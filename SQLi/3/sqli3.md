@@ -25,7 +25,7 @@ Ahora vamos a Burp Suite y elegimos la request para esa URL. La mandamos al repe
 
 Ahora vamos a aprovechar esta vulnerabilidad para hacer una UNION con la tabla de usuarios, para poder mostrar esas columnas.
 
-Antes de poder hacer UNION debemos identificar cuantas columnas está devolviendo el sistema. Mi intuición me dice que es 2: El título y la descripción. Probamos en burp y como devuelve 200 OK significa que tiene esa cantidad de columnas. Al probar 3 o más me devolvió 500 Internal Server Error.
+Antes de poder hacer UNION debemos identificar cuantas columnas está devolviendo el sistema. Mi intuición me dice que es 2: el título y la descripción. Probamos en burp y como devuelve 200 OK significa que tiene esa cantidad de columnas. Al probar 3 o más me devolvió 500 Internal Server Error.
 
 ![Imagen 4](4.png)
 

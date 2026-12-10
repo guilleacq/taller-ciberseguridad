@@ -21,9 +21,9 @@ Revisamos la respuesta HTML. Vemos que la información que insertamos en el camp
 
 ![Imagen 3](3.png)
 
-En este caso no podemos insertar etiquetas `<script>` porque `innerHTML` no ejecuta los scripts que inserta: el navegador crea la etiqueta pero no corre su código. Tenemos que utilizar algo que pueda dinámicamente ejecutarlo. Para eso conviene usar un elemento con un atributo `onload` por ejemplo o `onerror`, que permiten ejecutar JavaScript reaccionando a un evento.
+En este caso no podemos insertar etiquetas `<script>` porque `innerHTML` no ejecuta los scripts que inserta. El navegador crea la etiqueta pero no corre su código. Tenemos que utilizar algo que pueda dinámicamente ejecutarlo. Para eso conviene usar un elemento con un atributo `onload` por ejemplo o `onerror`, que permiten ejecutar JavaScript reaccionando a un evento.
 
-Para eso armamos una imagen que apunta a un archivo que no existe. El navegador intenta cargarla, falla, y eso dispara el `onerror`, que es donde está el `alert`:
+Para lograrlo armamos una imagen que apunta a un archivo que no existe. El navegador intenta cargarla, falla, y eso dispara el `onerror`, que es donde está el `alert`:
 
 ```html
 <img src="linkinvalido" onerror=alert("prueba")>

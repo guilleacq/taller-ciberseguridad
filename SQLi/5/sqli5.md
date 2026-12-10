@@ -11,7 +11,7 @@ Hay una vulnerabilidad de SQL Injection en el filtro de productos. El laboratori
 
 ## Paso a paso
 
-Entramos al filtro de una categoría. Nos paramos justo en ese parámetro porque `category` es el valor que termina formando parte de la consulta SQL y, por lo tanto, el que se puede modificar. En el banner del laboratorio ya aparece el string que tenemos que lograr que devuelva la base de datos.
+Entramos al filtro de una categoría. Nos paramos justo en ese parámetro porque `category` es el valor que termina formando parte de la consulta SQL y es el que se puede modificar. En el banner del laboratorio ya aparece el string que tenemos que lograr que devuelva la base de datos.
 
 ![Imagen 1](1.png)
 
@@ -19,7 +19,7 @@ Voy a Burp, busco la petición y la mando al Repeater. Desde ahí puedo cambiar 
 
 ![Imagen 2](2.png)
 
-Uso `ORDER BY` para revisar cuántas columnas devuelve la consulta, igual que en el laboratorio anterior. Necesito ese número porque un `UNION` tiene que devolver la misma cantidad de columnas que la consulta original: si no coincide, el motor tira error. Voy subiendo el número de a uno hasta que falle, y la última que funcionó es el total. En este caso también son 3.
+Uso `ORDER BY` para revisar cuántas columnas devuelve la consulta, igual que en el laboratorio anterior. Necesito ese número porque un `UNION` tiene que devolver la misma cantidad de columnas que la consulta original. Si no coincide, el motor tira error. Voy subiendo el número de a uno hasta que falle, y la última que funcionó es el total. En este caso también son 3.
 
 ![Imagen 3](3.png)
 
@@ -49,4 +49,4 @@ Volvemos a la página del laboratorio y estaba resuelto:
 
 ![Imagen 6](6.png)
 
-Lo importante de esto creo que es entender que en un `UNION` cada posición tiene un tipo y que el texto solo entra donde la columna lo permite.
+Lo importante de esto es entender que en un `UNION` cada posición tiene un tipo y que el texto solo entra donde la columna lo permite.
